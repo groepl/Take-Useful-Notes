@@ -23,7 +23,7 @@ _The Minimalist’s Zettelkasten: Think Better with Less_, authored by Edmund Gr
 
 **Previews**
 - Podcast from NotebookLM on YouTube: [The Minimalist’s Zettelkasten](https://youtu.be/aynr1wJIULk?si=IKk1DwVv4uv0GNpT)<br>
-- Seven simple rules to start with: [The Minimalist’s Zettelkasten](https://www.linkedin.com/posts/groepl_the-book-is-at-beta-reading-stage-publication-activity-7411356696914157568-jAFa/)
+- Seven simple rules: [The Minimalist’s Zettelkasten](https://www.linkedin.com/posts/groepl_the-book-is-at-beta-reading-stage-publication-activity-7411356696914157568-jAFa/)
 - Five types of notes: [The Minimalist’s Zettelkasten](https://www.linkedin.com/posts/groepl_the-minimalists-zettelkasten-ugcPost-7511370900043087872-IjXp/)
 - Five repeating cycles: [The Minimalist’s Zettelkasten](https://www.linkedin.com/posts/groepl_the-minimalists-zettelkasten-ugcPost-7523744358324654080-F7rl/)
 
