@@ -20,7 +20,7 @@ _The Minimalist’s Zettelkasten: Think Better with Less_, authored by Edmund Gr
 **Notes, Figures & Index**
 - [The Minimalist’s Zettelkasten - Notes](https://github.com/groepl/Take-Useful-Notes/blob/main/Assets/Minimalists-Zettelkasten_Notes.pdf): all notes from the book. Download PDF to use links to sources.
 - [The Minimalist’s Zettelkasten - Figures](https://github.com/groepl/Take-Useful-Notes/tree/main/Visuals/Figures): all figures from the book. Zoom in for details.
-- [The Minimalist’s Zettelkasten - Index](https://github.com/groepl/Take-Useful-Notes/blob/main/Assets/Minimalist-Index_v24_2026-12-22.pdf): all main terms from the book. Explore the key terms.
+- [The Minimalist’s Zettelkasten - Index](https://github.com/groepl/Take-Useful-Notes/blob/main/Assets/Minimalist-Index_v24_2026-12-22.pdf): all main terms from the book. Explore your key terms.
 
 **Previews**
 - Podcast from NotebookLM on YouTube: [The Minimalist’s Zettelkasten](https://youtu.be/aynr1wJIULk?si=IKk1DwVv4uv0GNpT)<br>
